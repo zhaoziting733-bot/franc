@@ -1,0 +1,5 @@
+group	inputs	calls per batch	base us/call	new us/call	new/base
+Everyday English	10	600	101.0	97.6	0.97
+Everyday German with non-ASCII characters	6	600	99.6	109.7	1.10
+Everyday Russian	10	600	14.0	20.1	1.43
+Full German, French and Spanish fixtures	3	99	1337.3	1400.2	1.05

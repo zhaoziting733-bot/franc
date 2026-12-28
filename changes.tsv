@@ -1,0 +1,123 @@
+pkg	set	key	lang	script	slot	offset	length	before	after	outcome
+franc-min	20	rus	rus	Cyrillic	start	0	20	bul	rus	gain
+franc-min	40	rus	rus	Cyrillic	middle	430	40	bos	rus	gain
+franc-min	20	tur	tur	Latin	end	940	20	lin	tur	gain
+franc-min	20	ukr	ukr	Cyrillic	start	0	20	ukr	bul	loss
+franc-min	20	ron_2006	ron	Latin	start	0	20	spa	ron	gain
+franc-min	20	bos_latn	bos	Latin	end	940	20	jav	srp	changed miss
+franc-min	everyday	rus	rus	Cyrillic	3	0	31	bos	ukr	changed miss
+franc-min	everyday	rus	rus	Cyrillic	7	0	34	ukr	rus	gain
+franc-min	everyday	rus	rus	Cyrillic	8	0	27	bul	ukr	changed miss
+franc-min	everyday	rus	rus	Cyrillic	9	0	25	rus	koi	loss
+franc-min	everyday	rus	rus	Cyrillic	10	0	29	bos	srp	changed miss
+franc-min	everyday	ukr	ukr	Cyrillic	6	0	21	bos	ukr	gain
+franc-min	everyday	ukr	ukr	Cyrillic	8	0	31	srp	ukr	gain
+franc-min	everyday	bul	bul	Cyrillic	2	0	28	bos	bul	gain
+franc-min	everyday	bul	bul	Cyrillic	4	0	23	srp	bul	gain
+franc-min	everyday	bul	bul	Cyrillic	7	0	26	ukr	rus	changed miss
+franc-min	everyday	bul	bul	Cyrillic	8	0	27	bos	srp	changed miss
+franc-min	everyday	uzn_cyrl	uzn	Cyrillic	4	0	27	ukr	uzn	gain
+franc-min	everyday	uzn_cyrl	uzn	Cyrillic	8	0	18	kaz	uzn	gain
+franc-min	everyday	deu	deu	Latin	8	0	32	ces	deu	gain
+franc-min	everyday	pol	pol	Latin	2	0	24	hau	pol	gain
+franc-min	everyday	pol	pol	Latin	5	0	28	hms	pol	gain
+franc-min	everyday	pol	pol	Latin	7	0	34	hrv	pol	gain
+franc-min	everyday	pol	pol	Latin	9	0	26	hau	pol	gain
+franc	20	rus	rus	Cyrillic	start	0	20	bul	rus	gain
+franc	40	rus	rus	Cyrillic	middle	430	40	bos	rus	gain
+franc	20	tur	tur	Latin	end	940	20	tso	tur	gain
+franc	20	ukr	ukr	Cyrillic	start	0	20	ukr	bul	loss
+franc	20	ron_2006	ron	Latin	start	0	20	vec	ron	gain
+franc	80	bos_cyrl	bos	Cyrillic	end	860	80	mkd	srp	changed miss
+franc	20	bos_latn	bos	Latin	end	940	20	jav	srp	changed miss
+franc	40	azj_cyrl	azj	Cyrillic	middle	430	40	tgk	azj	gain
+franc	20	ces	ces	Latin	start	0	20	ven	ces	gain
+franc	20	ces	ces	Latin	end	940	20	slk	ces	gain
+franc	20	bel	bel	Cyrillic	end	940	20	kir	bel	gain
+franc	20	bul	bul	Cyrillic	start	0	20	mkd	rus	changed miss
+franc	40	swe	swe	Latin	start	20	40	nno	swe	gain
+franc	20	slk	slk	Latin	middle	550	20	ada	slk	gain
+franc	20	tuk_cyrl	tuk	Cyrillic	start	0	20	uzn	tuk	gain
+franc	40	tgk	tgk	Cyrillic	start	20	40	tgk	uzn	loss
+franc	20	glg	glg	Latin	end	940	20	eng	spa	changed miss
+franc	20	nso	nso	Latin	start	0	20	fra	nso	gain
+franc	80	dyu	dyu	Latin	middle	470	80	emk	dyu	gain
+franc	20	lav	lvs	Latin	end	940	20	lit	lvs	gain
+franc	40	src	src	Latin	middle	430	40	por	src	gain
+franc	20	men	men	Latin	middle	550	20	tso	men	gain
+franc	20	dip	dip	Latin	start	0	20	ada	dip	gain
+franc	20	est	ekk	Latin	middle	550	20	bum	ekk	gain
+franc	everyday	rus	rus	Cyrillic	3	0	31	bos	ukr	changed miss
+franc	everyday	rus	rus	Cyrillic	7	0	34	ukr	rus	gain
+franc	everyday	rus	rus	Cyrillic	8	0	27	mkd	ukr	changed miss
+franc	everyday	rus	rus	Cyrillic	9	0	25	rus	koi	loss
+franc	everyday	rus	rus	Cyrillic	10	0	29	bos	srp	changed miss
+franc	everyday	ukr	ukr	Cyrillic	6	0	21	mkd	ukr	gain
+franc	everyday	ukr	ukr	Cyrillic	8	0	31	srp	ukr	gain
+franc	everyday	bul	bul	Cyrillic	2	0	28	bos	bul	gain
+franc	everyday	bul	bul	Cyrillic	3	0	22	bul	mkd	loss
+franc	everyday	bul	bul	Cyrillic	7	0	26	tat	tgk	changed miss
+franc	everyday	bul	bul	Cyrillic	8	0	27	bos	srp	changed miss
+franc	everyday	uzn_cyrl	uzn	Cyrillic	4	0	27	tat	khk	changed miss
+franc	everyday	uzn_cyrl	uzn	Cyrillic	5	0	20	uzn	kir	loss
+franc	everyday	uzn_cyrl	uzn	Cyrillic	8	0	18	kir	uzn	gain
+franc	everyday	deu	deu	Latin	10	0	29	cat	nds	changed miss
+franc	everyday	pol	pol	Latin	2	0	24	hau	pol	gain
+franc	everyday	pol	pol	Latin	5	0	28	hms	pol	gain
+franc	everyday	pol	pol	Latin	7	0	34	hrv	pol	gain
+franc	everyday	pol	pol	Latin	9	0	26	hau	pol	gain
+franc-all	20	rus	rus	Cyrillic	start	0	20	bul	rus	gain
+franc-all	40	rus	rus	Cyrillic	middle	430	40	bos	rus	gain
+franc-all	20	tur	tur	Latin	end	940	20	ajg	tur	gain
+franc-all	20	ukr	ukr	Cyrillic	start	0	20	oaa	bul	changed miss
+franc-all	20	ron_2006	ron	Latin	start	0	20	ina	ron	gain
+franc-all	80	bos_cyrl	bos	Cyrillic	end	860	80	mkd	srp	changed miss
+franc-all	20	bos_latn	bos	Latin	end	940	20	mxv	srp	changed miss
+franc-all	40	azj_cyrl	azj	Cyrillic	middle	430	40	kaa	azj	gain
+franc-all	20	ces	ces	Latin	start	0	20	ven	ces	gain
+franc-all	20	ces	ces	Latin	end	940	20	slk	ces	gain
+franc-all	20	bel	bel	Cyrillic	end	940	20	kir	bel	gain
+franc-all	20	bul	bul	Cyrillic	start	0	20	mkd	rus	changed miss
+franc-all	40	swe	swe	Latin	start	20	40	nno	swe	gain
+franc-all	20	hat_popular	hat	Latin	start	0	20	crs	pcd	changed miss
+franc-all	20	slk	slk	Latin	middle	550	20	gej	slk	gain
+franc-all	20	tuk_cyrl	tuk	Cyrillic	start	0	20	tyv	tuk	gain
+franc-all	40	tgk	tgk	Cyrillic	start	20	40	tgk	uzn	loss
+franc-all	20	tgk	tgk	Cyrillic	middle	550	20	gld	tgk	gain
+franc-all	20	cat	cat	Latin	middle	550	20	oci	cat	gain
+franc-all	20	lit	lit	Latin	start	0	20	smo	lit	gain
+franc-all	20	nso	nso	Latin	start	0	20	fra	nso	gain
+franc-all	80	dyu	dyu	Latin	middle	470	80	emk	dyu	gain
+franc-all	20	lav	lvs	Latin	end	940	20	lit	lvs	gain
+franc-all	40	src	src	Latin	middle	430	40	por	src	gain
+franc-all	20	men	men	Latin	middle	550	20	tso	men	gain
+franc-all	20	men	men	Latin	end	940	20	srr	xsm	changed miss
+franc-all	20	dip	dip	Latin	start	0	20	ztu	chj	changed miss
+franc-all	20	tem	tem	Latin	start	0	20	fij	tem	gain
+franc-all	20	est	ekk	Latin	middle	550	20	ast	ekk	gain
+franc-all	40	snk	snk	Latin	middle	430	40	cof	snk	gain
+franc-all	everyday	rus	rus	Cyrillic	3	0	31	bos	ukr	changed miss
+franc-all	everyday	rus	rus	Cyrillic	5	0	26	tgk	yrk	changed miss
+franc-all	everyday	rus	rus	Cyrillic	6	0	21	mkd	yrk	changed miss
+franc-all	everyday	rus	rus	Cyrillic	7	0	34	ukr	rus	gain
+franc-all	everyday	rus	rus	Cyrillic	9	0	25	rus	koi	loss
+franc-all	everyday	rus	rus	Cyrillic	10	0	29	bos	yrk	changed miss
+franc-all	everyday	ukr	ukr	Cyrillic	6	0	21	mkd	ukr	gain
+franc-all	everyday	ukr	ukr	Cyrillic	8	0	31	srp	ukr	gain
+franc-all	everyday	bul	bul	Cyrillic	2	0	28	bos	bul	gain
+franc-all	everyday	bul	bul	Cyrillic	3	0	22	bul	mkd	loss
+franc-all	everyday	bul	bul	Cyrillic	7	0	26	tat	tgk	changed miss
+franc-all	everyday	bul	bul	Cyrillic	8	0	27	bos	srp	changed miss
+franc-all	everyday	bel	bel	Cyrillic	4	0	26	kjh	bel	gain
+franc-all	everyday	uzn_cyrl	uzn	Cyrillic	4	0	27	tat	kaa	changed miss
+franc-all	everyday	uzn_cyrl	uzn	Cyrillic	5	0	20	uzn	tyv	loss
+franc-all	everyday	uzn_cyrl	uzn	Cyrillic	8	0	18	kir	uzn	gain
+franc-all	everyday	deu	deu	Latin	2	0	27	crs	nds	changed miss
+franc-all	everyday	deu	deu	Latin	8	0	32	fry	nds	changed miss
+franc-all	everyday	deu	deu	Latin	9	0	33	mah	deu	gain
+franc-all	everyday	pol	pol	Latin	1	0	27	hsb	pol	gain
+franc-all	everyday	pol	pol	Latin	2	0	24	zro	hsb	changed miss
+franc-all	everyday	pol	pol	Latin	5	0	28	hms	pol	gain
+franc-all	everyday	pol	pol	Latin	7	0	34	hrv	pol	gain
+franc-all	everyday	pol	pol	Latin	8	0	26	kqs	pol	gain
+franc-all	everyday	pol	pol	Latin	9	0	26	hau	pol	gain
